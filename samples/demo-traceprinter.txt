@@ -1,0 +1,2612 @@
+TRACEPRINTER version 1.02
+ -- HEADER FILE INFORMATION --
+      TRACE_FILE_NAME:: synthetic.kev
+      TRACE_VER_MAJOR:: 1
+      TRACE_VER_MINOR:: 01
+   TRACE_LITTLE_ENDIAN:: TRUE
+       TRACE_ENCODING:: 16 byte events
+  TRACE_CYCLES_PER_SEC:: 1000000000
+        TRACE_CPU_NUM:: 2
+        TRACE_SYSNAME:: QNX
+        TRACE_MACHINE:: x86pc
+ -- KERNEL EVENTS --
+t:0x0 CPU:00 CONTROL  :TRACE_START      
+t:0x0 CPU:00 PROCESS  :PROCCREATE_NAME  ppid:0 pid:0 name:proc/boot/procnto-smp-instr
+t:0x2710 CPU:00 PROCESS  :PROCCREATE_NAME  ppid:1 pid:0 name:sensor
+t:0x3a98 CPU:00 PROCESS  :PROCCREATE_NAME  ppid:1 pid:0 name:logger
+t:0x4e20 CPU:00 PROCESS  :PROCCREATE_NAME  ppid:1 pid:0 name:worker
+t:0x61a8 CPU:00 THREAD   :THCREATE         pid:1 tid:1
+t:0x6d60 CPU:01 THREAD   :THCREATE         pid:1 tid:2
+t:0x7918 CPU:00 THREAD   :THCREATE         pid:100 tid:1
+t:0x84d0 CPU:01 THREAD   :THCREATE         pid:100 tid:2
+t:0x9088 CPU:01 THREAD   :THCREATE         pid:200 tid:1
+t:0x9c40 CPU:00 THREAD   :THCREATE         pid:300 tid:1
+t:0xa7f8 CPU:00 THREAD   :THCREATE         pid:300 tid:2
+t:0xb3b0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0xb3b0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0xbb80 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0xbb80 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x16760 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x16760 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x16f30 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1b198 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x1b580 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x1b580 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1bd50 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1d8a8 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x222e0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x222e0 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x22ab0 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x31510 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x31510 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x31ce0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x44d90 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x44d90 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x45560 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x47c70 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x47c70 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x48440 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x4bed8 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x4da30 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x5ef88 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x5ef88 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x5f758 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x668a0 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x668a0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x67070 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x6e1b8 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x6f158 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x74360 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x81a38 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x84918 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x87be0 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x87be0 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x883b0 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x8ca00 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x8ca00 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x8d1d0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x93378 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x94ae8 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x979c8 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x979c8 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x98198 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0xa0668 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0xa0668 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xa0668 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xa0e38 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xbb030 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xbb030 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0xbb800 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0xc15c0 CPU:00 THREAD   :THNANOSLEEP      pid:100 tid:1
+t:0xc2948 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0xc2948 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0xc3118 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0xc8af0 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0xcaa30 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0xcfc38 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0xcfc38 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0xd0408 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0xe82d8 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0xe82d8 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0xe8aa8 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0xf2300 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0xf2300 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0xf2ad0 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x100978 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x1024d0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x1024d0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x102ca0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x103470 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x103470 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x105798 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x10fba8 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x111318 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:2
+t:0x1126a0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x1126a0 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x112a88 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x112e70 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x112e70 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x112e70 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x113640 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x133dc8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x133dc8 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x134598 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x135920 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x137090 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x13f178 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x13f178 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x13f948 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x14ff00 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x14ff00 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x1506d0 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x159370 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x159370 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x159b40 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x16b480 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x16db90 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x16f300 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x16f300 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x16fad0 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x171628 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x173d38 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x17dd60 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x17dd60 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x17e530 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x180c40 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x180c40 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x181410 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x1940d8 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1940d8 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x1948a8 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x195078 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x196400 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x1a7958 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x1a7d40 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:1
+t:0x1a90c8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x1a90c8 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x1a9898 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1aa068 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x1abbc0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x1abbc0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x1ac390 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x1b63b8 CPU:01 THREAD   :THNANOSLEEP      pid:1 tid:2
+t:0x1b7740 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x1b7740 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x1b7740 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1b7f10 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1b9e50 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x1d4fe8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x1d4fe8 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x1d57b8 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x1e4dd0 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1e4dd0 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1e55a0 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1f1cd8 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1f1cd8 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x1f24a8 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x1f72c8 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x1f9208 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x1fa1a8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x1fa1a8 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x1fa978 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x2070b0 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0x208438 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x208438 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x208c08 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x209ba8 CPU:01 THREAD   :THNANOSLEEP      pid:1 tid:2
+t:0x20af30 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x20af30 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x20b700 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x20d640 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x20e9c8 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x219990 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0x21ad18 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x21ad18 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x21b4e8 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x22c658 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x22e980 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x23bc70 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x23bc70 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x23c440 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x23c440 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x23c440 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x23cc10 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x247fc0 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x249f00 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x24d1c8 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x24f8d8 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x251430 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x251430 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x251c00 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x258578 CPU:01 THREAD   :THNANOSLEEP      pid:1 tid:2
+t:0x259900 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x259900 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x25a0d0 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x2717d0 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0x272b58 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x272b58 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x273328 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x2742c8 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x2742c8 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x274a98 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x27a088 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x27bfc8 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x282940 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x282940 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x283110 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x2863d8 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x287f30 CPU:01 THREAD   :THNANOSLEEP      pid:100 tid:2
+t:0x2892b8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x2892b8 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x289a88 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x2936c8 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x2936c8 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x293e98 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x299870 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x299870 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x29a040 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x29c750 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x29f248 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x2acd08 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x2acd08 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x2ad4d8 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x2b4238 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x2b4238 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x2b4a08 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x2b55c0 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x2b7500 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x2be648 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x2be648 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x2bee18 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x2c0d58 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0x2c20e0 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x2c20e0 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x2c28b0 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x2e5360 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x2e66e8 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x2ea950 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x2ea950 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x2eb120 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x2f4d60 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x2f4d60 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x2f5530 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x2f9f68 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x2f9f68 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x2fa738 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x30dbd0 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x30dbd0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x30e3a0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x31b2a8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x31b2a8 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x31ba78 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x324718 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x326270 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x333560 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x335c70 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x338380 CPU:01 THREAD   :THNANOSLEEP      pid:1 tid:2
+t:0x339708 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x339708 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x339ed8 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x346610 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x346610 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x346de0 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x34f698 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x350250 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x3596c0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x3596c0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x359e90 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x36d328 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x36d328 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x36daf8 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x3763b0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x3763b0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x376b80 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x37a230 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x37aa00 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x387908 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x387908 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x3880d8 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x3884c0 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x3884c0 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x388c90 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x3953c8 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x396f20 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x39f3f0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x39f3f0 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x39fbc0 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x3b18e8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x3b18e8 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x3b20b8 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x3bc4c8 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0x3bd850 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x3bd850 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x3be020 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x3d0130 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x3d0130 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x3d0900 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x3de7a8 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x3de7a8 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x3def78 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x3ec650 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x3ec650 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x3ece20 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x3fb498 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x3fb498 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x3fbc68 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x401e10 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x401e10 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x4025e0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x411fe0 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x412f80 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x420270 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x42ba08 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x42ba08 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x42c1d8 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x432768 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x432768 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x432f38 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x433320 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x436200 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x436db8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x436db8 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x437588 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x45d300 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x45d300 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x45dad0 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x465bb8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x465bb8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x466388 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x46d4d0 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x4703b0 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x47c318 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x47c700 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x47c700 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x47cae8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x47cae8 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x47ced0 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x47d2b8 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x4aa948 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x4aa948 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x4ab118 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x4ac888 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0x4adc10 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x4adc10 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x4ae3e0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x4aff38 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x4b2260 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x4b8fc0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x4b8fc0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x4b9790 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x4d8f78 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:2
+t:0x4da300 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x4da300 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x4daad0 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x4eb858 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x4eb858 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x4ec028 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x4faa88 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x4faa88 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x4fb258 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x50db38 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x510248 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x5119b8 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x5119b8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x512188 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x520418 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x5217a0 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x52ea90 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:2
+t:0x52fe18 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x52fe18 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x5305e8 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x533c98 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x53d8d8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x53d8d8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x53e0a8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x543a80 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x546190 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x54abc8 CPU:01 THREAD   :THNANOSLEEP      pid:100 tid:2
+t:0x54bf50 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x54bf50 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x54c720 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x551928 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:1
+t:0x552cb0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x552cb0 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x553480 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x5670e8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x5670e8 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x5678b8 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x56f9a0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x56f9a0 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x570170 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x58e9b8 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x58f188 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x59ad08 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x59ad08 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x59b4d8 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x5a4d30 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x5a4d30 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x5a5500 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x5bc430 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x5bc430 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x5bcc00 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x5d0098 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x5d0098 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x5d0480 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x5d0480 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x5d0868 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x5d0c50 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x5d4300 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x5d6a10 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x5f42b8 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x5f42b8 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x5f4a88 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x602160 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x602160 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x602930 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x620d90 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x620d90 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x621560 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x624058 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x624058 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x624828 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x62ffc0 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x632ea0 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x64b158 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0x64c4e0 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x64c4e0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x64ccb0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x64e420 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x64e420 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x64ebf0 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x66b110 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x66dff0 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x66ff30 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x66ff30 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x670700 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x67bab0 CPU:01 THREAD   :THNANOSLEEP      pid:1 tid:2
+t:0x67ce38 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x67ce38 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x67d608 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x686690 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x686690 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x686e60 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x6aa4c8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x6aa4c8 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x6aac98 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x6ac7f0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x6ac7f0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x6acfc0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x6b4108 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x6b5878 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x6cc3c0 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x6cc3c0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x6ccb90 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x6ceeb8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x6ceeb8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x6cf688 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x6dfc40 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x6e2738 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x6ee6a0 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x6ee6a0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x6eea88 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x6eee70 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x6ef258 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x6ef640 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x701f20 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x701f20 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x7026f0 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x7084b0 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x7084b0 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x708c80 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x71c8e8 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x71c8e8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x71d0b8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x721af0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x721af0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x7222c0 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x72bf00 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0x72d288 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x72d288 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x72da58 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x7391f0 CPU:01 THREAD   :THNANOSLEEP      pid:100 tid:2
+t:0x73a578 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x73a578 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x73ad48 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x753fa0 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x753fa0 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x754770 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x75bca0 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x75bca0 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x75c470 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x75eb80 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x761678 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x771078 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x771078 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x771848 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x776a50 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x776a50 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x777220 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x79df38 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x79df38 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x79e708 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x7ab610 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x7ab610 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x7abde0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x7b13d0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x7b13d0 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x7b1ba0 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x7c8300 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x7c8300 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x7c8ad0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x7d80e8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x7d80e8 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x7d88b8 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x7da028 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x7dbb80 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x7dcf08 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x7ddac0 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x7e6b48 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x7f0f58 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x7f0f58 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x7f1728 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x7fda78 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x7fda78 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x7fe248 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x8076b8 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x808e28 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x818ff8 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x818ff8 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x8197c8 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x82b4f0 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0x82c878 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x82c878 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x82d048 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x830ec8 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x831a80 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x831a80 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x832250 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x8335d8 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x841098 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x841098 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x841868 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x8577f8 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x8577f8 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x857fc8 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x8652b8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x8652b8 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x865a88 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x86eef8 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x8719f0 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x87ae60 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x87ae60 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x87b630 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x884e88 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x884e88 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x885658 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x8915c0 CPU:01 THREAD   :THNANOSLEEP      pid:1 tid:2
+t:0x892948 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x892948 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x892d30 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x892d30 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x893118 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x893500 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x8a2730 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x8a5610 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x8ae2b0 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x8c2300 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x8c2300 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x8c2ad0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x8c4628 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x8c4628 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x8c4df8 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x8d1148 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x8d1530 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x8d1530 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x8d1d00 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x8d4028 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x8d4fc8 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x8d6350 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x8d8e48 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x8e3258 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0x8e45e0 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x8e45e0 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x8e4db0 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x8ef5a8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x8ef5a8 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x8efd78 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x900b00 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x900b00 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x9012d0 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x90ca68 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x90f178 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x912828 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x912828 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x912ff8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x917260 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x918db8 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x920ab8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x920ab8 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x921288 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x922228 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x9327e0 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:1
+t:0x933b68 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x933b68 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x934338 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x93d7a8 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x93d7a8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x93df78 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x949af8 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x94a6b0 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x94be20 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x94be20 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x94c5f0 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x95bff0 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x962968 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x962968 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x963138 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x965078 CPU:00 THREAD   :THNANOSLEEP      pid:100 tid:1
+t:0x966400 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x966400 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x966bd0 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x9809e0 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x982150 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x98b5c0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x98b5c0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x98bd90 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x98fc10 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x990f98 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x990f98 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x990f98 CPU:00 THREAD   :THMUTEX          pid:100 tid:1
+t:0x991768 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x991b50 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x9a3490 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x9a3490 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x9a3c60 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x9a5f88 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x9a5f88 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x9a6758 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x9b9bf0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x9b9bf0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x9ba3c0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x9c1cd8 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x9c43e8 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x9d0f08 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x9d0f08 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x9d16d8 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x9d49a0 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x9d5170 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x9e2460 CPU:01 THREAD   :THNANOSLEEP      pid:100 tid:2
+t:0x9e37e8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x9e37e8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x9e3fb8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x9f06f0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x9f06f0 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x9f0ec0 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x9f1690 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x9f2248 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x9f2a18 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x9f3da0 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x9fd9e0 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x9fe1b0 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0xa04b28 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0xa052f8 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0xa06a68 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0xa0f708 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xa0f708 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xa0fed8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xa14910 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0xa158b0 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0xa1c610 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0xa1c610 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0xa1cde0 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0xa1ed20 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xa1ed20 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xa1f4f0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xa27da8 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0xa2bc28 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0xa2e720 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0xa35098 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0xa45e20 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xa45e20 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xa465f0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xa4bfc8 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:2
+t:0xa4d350 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0xa4d350 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0xa4db20 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0xa5f848 CPU:00 THREAD   :THNANOSLEEP      pid:100 tid:1
+t:0xa60bd0 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0xa60bd0 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0xa613a0 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0xa64e38 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xa64e38 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0xa65608 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0xa7c920 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0xa7c920 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0xa7d0f0 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0xa8a7c8 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0xa8a7c8 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0xa8a7c8 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0xa8a7c8 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0xa8af98 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0xa8af98 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0xaa3250 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0xaa3250 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xaa3a20 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xab8df8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0xab8df8 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0xab95c8 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0xac4d60 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xac4d60 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xac5530 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xacf558 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xacf558 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0xacfd28 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0xadef58 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0xadef58 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0xadf728 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0xaeb690 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0xaeb690 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0xaebe60 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0xaee188 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0xaf04b0 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0xaf6270 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:2
+t:0xaf75f8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0xaf75f8 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0xaf7dc8 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0xb03178 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0xb04500 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0xb04500 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xb04cd0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xb12b78 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0xb13b18 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0xb1e6f8 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0xb1e6f8 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0xb1eec8 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0xb1eec8 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0xb2fc50 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xb2fc50 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0xb30420 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0xb3bfa0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0xb3bfa0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0xb3c770 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0xb3fa38 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0xb3fa38 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xb40208 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xb4aa00 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0xb4c170 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0xb5fdd8 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0xb60990 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xb60990 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0xb60d78 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0xb60d78 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0xb61160 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0xb61548 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0xb6c128 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0xb6d4b0 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0xb6d4b0 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0xb6dc80 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0xb75d68 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0xb78090 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0xb78c48 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0xb78c48 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0xb79418 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0xb81cd0 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0xb81cd0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0xb824a0 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0xb86ed8 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0xb86ed8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xb876a8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xb90730 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0xb92a58 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0xb99f88 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0xb9bae0 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0xba37e0 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xba37e0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xba3fb0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xba4398 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0xba6e90 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0xba89e8 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0xba89e8 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0xba91b8 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0xbaa158 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0xbad420 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0xbadbf0 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xbadbf0 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0xbae3c0 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0xbc33b0 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0xbc33b0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xbc3b80 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xbc9170 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0xbcacc8 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0xbd3d50 CPU:01 THREAD   :THNANOSLEEP      pid:100 tid:2
+t:0xbd50d8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xbd50d8 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0xbd58a8 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0xbd7fb8 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0xbda2e0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0xbda2e0 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0xbdaab0 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0xbe52a8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0xbe52a8 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0xbe5a78 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0xbeeb00 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0xbeeb00 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0xbef2d0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0xbfd178 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0xbfd178 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0xbfd948 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0xc013e0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0xc013e0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0xc01bb0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0xc11998 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0xc13cc0 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0xc1b5d8 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0xc1b5d8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xc1bda8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xc20bc8 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0xc232d8 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0xc265a0 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0xc2bb90 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xc2bb90 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0xc2c360 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0xc2cb30 CPU:00 THREAD   :THNANOSLEEP      pid:100 tid:1
+t:0xc2deb8 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0xc2deb8 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0xc2e688 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0xc36388 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0xc386b0 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0xc3cd00 CPU:01 THREAD   :THNANOSLEEP      pid:1 tid:2
+t:0xc3e088 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0xc3e088 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0xc3e858 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0xc58a50 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0xc58a50 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0xc59220 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0xc73418 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0xc73418 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0xc73be8 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0xc77680 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0xc77680 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0xc77e50 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0xc96698 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0xc96698 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xc96e68 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xca3d70 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0xca3d70 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0xca4540 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0xca6480 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xca6480 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0xca6c50 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0xca8b90 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0xca9360 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0xccc5e0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0xccc5e0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0xcccdb0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0xcd1fb8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0xcd1fb8 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0xcd2788 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0xceaa40 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0xceaa40 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0xceb210 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0xcfee78 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0xd005e8 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0xd04080 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0xd04080 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0xd04850 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0xd14e08 CPU:01 THREAD   :THNANOSLEEP      pid:1 tid:2
+t:0xd16190 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0xd16190 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0xd16960 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0xd25f78 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0xd25f78 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0xd26748 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0xd27ad0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0xd27ad0 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0xd282a0 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0xd38088 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0xd38088 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0xd38858 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0xd45760 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0xd45760 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0xd45f30 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0xd499c8 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0xd499c8 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0xd4a198 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0xd60ce0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0xd60ce0 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0xd614b0 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0xd62068 CPU:01 THREAD   :THNANOSLEEP      pid:1 tid:2
+t:0xd633f0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0xd633f0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xd63bc0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xd6d030 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:1
+t:0xd6e3b8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0xd6e3b8 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0xd6eb88 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0xd70eb0 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0xd71e50 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0xd79380 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0xd8c818 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xd8c818 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xd8cfe8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xd94130 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0xd954b8 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0xd99338 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0xd9b278 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0xd9b278 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0xd9ba48 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0xd9c9e8 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0xda1038 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0xdb2978 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xdb2978 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0xdb3148 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0xdb4ca0 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0xdb6028 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0xdb6028 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0xdb67f8 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0xdbf498 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0xdc0ff0 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0xdc13d8 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0xdc17c0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0xdc17c0 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0xdc1ba8 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0xdc1f90 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0xdc69c8 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0xdc7d50 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0xdc7d50 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0xdc8520 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0xdd2d18 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0xdd2d18 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xdd34e8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xdd8308 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0xdd9a78 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0xde1b60 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0xde2ee8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xde2ee8 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0xde36b8 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0xdef238 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0xdef238 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0xdefa08 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0xdfa9d0 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0xdfa9d0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xdfb1a0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xdfe468 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0xe01b18 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0xe06168 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xe06168 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0xe06938 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0xe0cae0 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0xe21eb8 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0xe21eb8 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0xe22688 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0xe362f0 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0xe37678 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0xe37678 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xe37e48 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xe4a340 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0xe4a340 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0xe4ab10 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0xe54750 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xe54750 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xe54f20 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xe61a40 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0xe63d68 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0xe6b298 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0xe6ba68 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0xe6ba68 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0xe6c238 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0xe6d1d8 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0xe6ed30 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0xe7b468 CPU:01 THREAD   :THNANOSLEEP      pid:100 tid:2
+t:0xe7c7f0 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xe7c7f0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xe7cfc0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xe8c1f0 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0xe8d960 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0xe90458 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0xe90458 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0xe90c28 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0xe9a480 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0xea38f0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0xea38f0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0xea40c0 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0xeab9d8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xeab9d8 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0xeac1a8 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0xece0a0 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0xecf428 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0xed03c8 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0xed03c8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xed0b98 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xed1f20 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0xed1f20 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0xed26f0 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0xed3a78 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0xed4a18 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0xedafa8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xedafa8 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0xedb778 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0xedee28 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0xedee28 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0xedf5f8 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0xee24d8 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0xf014f0 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0xf014f0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xf01cc0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xf0b518 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0xf0b518 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0xf0b900 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0xf0bce8 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0xf0f398 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0xf12e30 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0xf15540 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0xf15928 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0xf1ed98 CPU:01 THREAD   :THNANOSLEEP      pid:100 tid:2
+t:0xf20120 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xf20120 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0xf208f0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0xf27650 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0xf285f0 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0xf387c0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0xf387c0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xf38f90 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xf3aed0 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0xf3aed0 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0xf3b6a0 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0xf65680 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xf65680 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xf65e50 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xf66a08 CPU:00 THREAD   :THNANOSLEEP      pid:100 tid:1
+t:0xf67d90 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0xf67d90 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0xf68560 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0xf71db8 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0xf75850 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0xf7f490 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0xf890d0 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0xf890d0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0xf898a0 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0xf8ac28 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xf8ac28 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xf8b3f8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xf8cb68 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0xf8e2d8 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0xf8f660 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0xf90600 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0xf992a0 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xf992a0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0xf99a70 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0xf9c568 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0xf9c568 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0xf9cd38 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0xfa3e80 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0xfb6f30 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0xfb6f30 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0xfb7700 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0xfc49f0 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0xfc5990 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:2
+t:0xfc5d78 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0xfc5d78 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0xfc6548 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0xfc6d18 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0xfc6d18 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0xfc74e8 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0xfe16e0 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:1
+t:0xfe2a68 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0xfe2a68 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0xfe3238 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0xfe6cd0 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0xfe6cd0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0xfe74a0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0xff0cf8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0xff0cf8 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0xff14c8 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0xffc0a8 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0xffd048 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x100ca48 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x100ca48 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x100d218 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x10133c0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x10133c0 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1013b90 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1015eb8 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x1016a70 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x101d000 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x101d000 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x101d7d0 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x103c7e8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x103c7e8 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x103cfb8 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x1046428 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1046428 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1046bf8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x104c1e8 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x104f4b0 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x104f898 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x1051008 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x10513f0 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x10513f0 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x1051bc0 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x10569e0 CPU:01 THREAD   :THNANOSLEEP      pid:100 tid:2
+t:0x1057d68 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1057d68 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x1058538 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x10615c0 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x106e4c8 CPU:01 THREAD   :THNANOSLEEP      pid:1 tid:2
+t:0x106f850 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x106f850 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1070020 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x107b7b8 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x107b7b8 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x107bf88 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1082130 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x1082130 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x1082900 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x10a76d8 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:1
+t:0x10a8a60 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x10a8a60 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x10a9230 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x10aad88 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0x10ac110 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x10ac110 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x10ac8e0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x10bbef8 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x10bf5a8 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x10c0930 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x10c2c58 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x10ce7d8 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x10ce7d8 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x10cebc0 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x10cefa8 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x10dbeb0 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x10dbeb0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x10dc680 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x10de9a8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x10de9a8 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x10df178 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x10f7430 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x10f7430 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x10f7c00 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1103b68 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x1103b68 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x1104338 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x1123738 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1123738 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1123f08 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1133908 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0x1134c90 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x1134c90 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1135078 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0x1135460 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x1136400 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1136400 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1136bd0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x113a668 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x113c5a8 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x1140bf8 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x1141f80 CPU:01 THREAD   :THNANOSLEEP      pid:100 tid:2
+t:0x1142368 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x1143308 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1143308 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1143ad8 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x11469b8 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x11534d8 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x11534d8 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x1153ca8 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x11607c8 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0x1161b50 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1161b50 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1162320 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x116e288 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x116f228 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x11705b0 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x11705b0 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1170d80 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x1173878 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x11874e0 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x11874e0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x11874e0 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x11874e0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x1187cb0 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x1187cb0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x1189808 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x118a3c0 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x1194000 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x1194000 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x11947d0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x11afd50 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x11afd50 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x11b0520 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x11b0908 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x11b0908 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x11b10d8 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x11bdbf8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x11bdbf8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x11be3c8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x11c8bc0 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x11c9778 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x11d89a8 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x11de380 CPU:00 THREAD   :THNANOSLEEP      pid:100 tid:1
+t:0x11deb50 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x11deb50 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x11df320 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x11df708 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x11df708 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x11dfed8 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x11fe720 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x11fe720 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x11feef0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x1202d70 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x1202d70 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x1203540 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x120c1e0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x120c1e0 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x120c9b0 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x122e8a8 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x122e8a8 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x122f078 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x1236d78 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x1236d78 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1237548 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x123b3c8 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x123e2a8 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x124f418 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x124f418 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x124fbe8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1266348 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x1266348 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x1266b18 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x126ff88 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x126ff88 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x1270758 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x1275190 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x1275190 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1275960 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x129a738 CPU:01 THREAD   :THNANOSLEEP      pid:1 tid:2
+t:0x129af08 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x129af08 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x129b6d8 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x129bac0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x129bac0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x129c290 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x12b87b0 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x12b87b0 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x12b8f80 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x12d0680 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x12d0680 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x12d0e50 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x12decf8 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x12decf8 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x12df4c8 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x12edb40 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x12edb40 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x12ee310 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x12fe4e0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x12fe4e0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x12fecb0 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x12ff480 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x12ff480 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x12ffc50 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1303eb8 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x13069b0 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x130daf8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x130daf8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x130e2c8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1312d00 CPU:00 CONTROL  :TRACE_STOP       
+t:0x1314088 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x131c940 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x13203d8 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x1329848 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x132f608 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x132f608 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x132fdd8 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x133a5d0 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x133a5d0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x133ada0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x1343658 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:2
+t:0x13449e0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x13449e0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x13451b0 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x134c6e0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x134c6e0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x134ceb0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x135d850 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x135e7f0 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x1365550 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0x13668d8 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x13668d8 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x13670a8 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x13737e0 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x137fb30 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x137fb30 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1380300 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1385120 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x13864a8 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x1394738 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x1394738 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x1394f08 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1397618 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1397618 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1397de8 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x13a7fb8 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0x13a9340 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x13a9340 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x13a9b10 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x13b46f0 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x13b52a8 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x13b75d0 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x13b75d0 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x13b7da0 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x13c8740 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:2
+t:0x13c9ac8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x13c9ac8 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x13ca298 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x13cc1d8 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x13cdd30 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x13d3708 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x13d5e18 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x13dfe40 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x13dfe40 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x13e0610 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x13e40a8 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x13e5c00 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x13e5c00 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x13e63d0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x13e6f88 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x1405000 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x1405000 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x14057d0 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1411f08 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x1411f08 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x14126d8 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1413290 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0x1414618 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1414618 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1414de8 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1430b38 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x1430b38 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x1431308 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1433248 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1433248 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1433a18 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x143f598 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x143f598 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x143fd68 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x1443418 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x1445b28 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x1458fc0 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x145c288 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x145c288 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x145ca58 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x14637b8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x14637b8 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1463f88 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x146c070 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x146e398 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x1470e90 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1470e90 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1471660 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x147c628 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x147e568 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x148c410 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x148c410 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x148cbe0 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x148df68 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x148ef08 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x1491230 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x1493940 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1493940 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x1494110 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x1496820 CPU:00 THREAD   :THNANOSLEEP      pid:100 tid:1
+t:0x1497ba8 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x1497ba8 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1498378 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x14af690 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x14af690 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x14afe60 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x14c0030 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x14c2740 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x14cbbb0 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x14cbbb0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x14cc380 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x14ccb50 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x14ccb50 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x14cd320 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x14d6f60 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x14d6f60 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x14d7730 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x14f9a10 CPU:01 THREAD   :THNANOSLEEP      pid:1 tid:2
+t:0x14fad98 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x14fad98 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x14fb568 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x150bf08 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x150bf08 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x150c6d8 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x150cea8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x150cea8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x150d678 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x151a968 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x151b138 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x151b138 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x151b908 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x151d460 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x1528040 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x15362d0 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x15362d0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1536aa0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x15508b0 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x15508b0 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x1551080 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x1561638 CPU:01 THREAD   :THNANOSLEEP      pid:100 tid:2
+t:0x15629c0 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x15629c0 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1563190 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1578180 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x157ac78 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x157cbb8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x157cbb8 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x157d388 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1588b20 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1588b20 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x15892f0 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x15a4488 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x15a4488 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x15a4c58 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x15b0fa8 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x15b0fa8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x15b1778 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x15b5dc8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x15b5dc8 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x15b6598 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x15c05c0 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x15c1178 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x15c2cd0 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x15c3c70 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x15c5f98 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x15df1f0 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x15df1f0 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x15df9c0 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x15dfda8 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x15dfda8 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x15e0578 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x15e4fb0 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x15e7e90 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x15f93e8 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x15f93e8 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x15f9bb8 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x160d820 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x160d820 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x160dff0 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x160f760 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x160f760 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x160ff30 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x1618bd0 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x1619f58 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x161a340 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x161a340 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x161ab10 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x161c280 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x161c280 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x161ca50 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x1627a18 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1627a18 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x16281e8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1635ca8 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x1637be8 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x1642bb0 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x1650a58 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x1650a58 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1651228 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x1651610 CPU:01 THREAD   :THNANOSLEEP      pid:100 tid:2
+t:0x1652998 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1652998 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1653168 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x166df18 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x166df18 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x166e300 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x166e300 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x166e6e8 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x166ead0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1677388 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x167a650 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x1687170 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0x16884f8 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x16884f8 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1688cc8 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x1689c68 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1689c68 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x168a438 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x168cf30 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x16986c8 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x16986c8 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1698e98 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x169bd78 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x169bd78 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x169c548 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x16bc8e8 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x16bec10 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x16c3648 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x16c49d0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x16c49d0 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x16c51a0 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x16c5d58 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x16c6cf8 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x16c6cf8 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x16c74c8 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x16e0338 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x16e0338 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x16e0b08 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x16f7e20 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x16f9d60 CPU:01 THREAD   :THNANOSLEEP      pid:1 tid:2
+t:0x16fa530 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x16fb0e8 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x16fb0e8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x16fb8b8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1702de8 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x1702de8 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x17035b8 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x17083d8 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x170be70 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x1714728 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x1714728 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x1714ef8 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1715e98 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x171e368 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x171fec0 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x17229b8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x17229b8 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1723188 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x172d598 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0x172e920 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x172e920 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x172f0f0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x173d768 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x173d768 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x173df38 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x1743cf8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1743cf8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x17444c8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x174cd80 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x1750048 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x175f278 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x175f278 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x175fa48 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1762928 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x176c180 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x176c180 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x176c950 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x1777918 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0x1778ca0 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1778ca0 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1779470 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x178b968 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0x178ccf0 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x178ccf0 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x178d4c0 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x1798870 CPU:00 THREAD   :THNANOSLEEP      pid:100 tid:1
+t:0x1799bf8 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x1799bf8 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x179a3c8 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x17a5778 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x17a5778 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x17a5f48 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x17aa598 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x17aa598 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x17aad68 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x17c8de0 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x17c8de0 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x17c95b0 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x17d1e68 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x17d1e68 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x17d2638 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x17db6c0 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x17de5a0 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x17e08c8 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x17ee770 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x17ee770 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x17eef40 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x17f3590 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x17f3590 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x17f3d60 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x180b848 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x180b848 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x180c018 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x181fc80 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x181fc80 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x1820450 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x18269e0 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x18290f0 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x1833118 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x1833118 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x18338e8 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x184c758 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x184c758 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x184cf28 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x185d8c8 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x185d8c8 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x185e098 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x185f420 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x185f420 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x185fbf0 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1871d00 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x1873470 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x1874fc8 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:2
+t:0x1876350 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x1876350 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x1876b20 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x1886138 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x1886138 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1886908 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x1889bd0 CPU:01 THREAD   :THNANOSLEEP      pid:1 tid:2
+t:0x188af58 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x188af58 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x188b728 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x18991e8 CPU:01 THREAD   :THNANOSLEEP      pid:100 tid:2
+t:0x189a570 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x189a570 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x189ad40 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x18a93b8 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x18a93b8 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x18a9b88 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x18b7260 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x18b7260 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x18b7a30 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x18c8f88 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x18c9b40 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x18cfce8 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x18db868 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x18db868 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x18dc038 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x18e77d0 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x18e77d0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x18e7fa0 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x18ec9d8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x18ec9d8 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x18ed1a8 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x18f1be0 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x18f1be0 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x18f23b0 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x18fd378 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x18fe318 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x190c5a8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x190c5a8 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x190cd78 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x191eaa0 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x191eaa0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x191f270 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1921980 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x1922920 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x19238c0 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x1926b88 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x192d500 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x192d500 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x192dcd0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x19384c8 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:1
+t:0x1939468 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x1939850 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x1939850 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x193a020 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x193a020 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x193cb18 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x19476f8 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:1
+t:0x1948a80 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x1948a80 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x1949250 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x194c130 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x1953e30 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1953e30 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1954600 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1961120 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x1961120 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x19618f0 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x196c0e8 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x196e028 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x1977c68 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1977c68 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1978438 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1994570 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x1994570 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x1994d40 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x19ad7c8 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x19ad7c8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x19adf98 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x19b50e0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x19b50e0 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x19b58b0 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x19c5a80 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x19c5a80 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x19c6250 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x19ce338 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x19ce338 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x19ceb08 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x19d7f78 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x19d8748 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x19dba10 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x19dba10 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x19dc1e0 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x19ec798 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x19ec798 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x19ecf68 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x19efe48 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x19efe48 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x19f0618 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x1a0f248 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x1a0f248 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1a0fa18 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1a128f8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x1a128f8 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x1a130c8 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x1a24620 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1a24620 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1a24df0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1a28888 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0x1a29c10 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x1a29c10 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x1a2a3e0 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1a33080 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x1a353a8 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x1a3ec00 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x1a3ec00 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x1a3f3d0 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1a3f7b8 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x1a50d10 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1a50d10 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1a514e0 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1a5dc18 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x1a60710 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x1a64590 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x1a64590 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1a64d60 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x1a7c078 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x1a7c078 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x1a7c848 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1a802e0 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1a802e0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x1a80ab0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x1a91450 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x1a91450 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x1a91c20 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x1a98980 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x1a99538 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x1a9a0f0 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:2
+t:0x1a9b478 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x1a9b478 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x1a9bc48 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x1aaf0e0 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x1aaf8b0 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x1ab3f00 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x1ab3f00 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x1ab46d0 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1ab8938 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x1ab98d8 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x1abd758 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x1abd758 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1abdf28 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1aca660 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x1acdd10 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x1ad90c0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x1ad90c0 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x1ad9890 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x1addee0 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x1ae4470 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1ae4470 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x1ae4c40 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x1aee880 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x1aef820 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x1af03d8 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:1
+t:0x1af1760 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x1af1760 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1af1f30 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x1af5db0 CPU:01 THREAD   :THNANOSLEEP      pid:1 tid:2
+t:0x1af7138 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x1af7138 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1af7908 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1b224a0 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x1b224a0 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x1b22c70 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x1b2b910 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1b2b910 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1b2c0e0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1b40ce8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1b40ce8 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x1b414b8 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x1b462d8 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x1b47278 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x1b564a8 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:1
+t:0x1b57830 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x1b57830 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1b58000 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x1b62fc8 CPU:01 THREAD   :THNANOSLEEP      pid:1 tid:2
+t:0x1b64350 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x1b64350 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1b64b20 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1b7e160 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x1b7e160 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x1b7e930 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1b80c58 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x1b823c8 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x1b8f2d0 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0x1b90658 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1b90658 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1b90e28 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1b9ecd0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x1b9ecd0 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1b9f4a0 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x1bb2d20 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x1bb34f0 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x1bc4278 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1bc4278 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1bc4a48 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1bc65a0 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x1bc65a0 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1bc6d70 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x1beea28 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1beea28 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1bef1f8 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1bfb930 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x1bfb930 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x1bfc100 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x1c07898 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1c07898 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x1c08068 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x1c16eb0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x1c16eb0 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1c17680 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1c18620 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x1c18620 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x1c18df0 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x1c35310 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1c35310 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1c35ae0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x1c35ae0 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x1c35ae0 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1c362b0 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1c504a8 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1c504a8 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1c50c78 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1c62d88 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x1c62d88 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x1c63558 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1c6e908 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x1c6f8a8 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x1c72b70 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1c72b70 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1c73340 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1c892d0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x1c892d0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x1c89aa0 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x1c90fd0 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1c90fd0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x1c917a0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x1c97948 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x1c97948 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x1c98118 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1ca7730 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x1caa228 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x1cad4f0 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x1caf818 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x1cb5da8 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x1cb5da8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1cb6578 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1cb7518 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:2
+t:0x1cb88a0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x1cb88a0 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x1cb9070 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x1ce20b0 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1ce20b0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x1ce2880 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:1
+t:0x1ce2880 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x1ce3c08 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x1ce3c08 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x1ce43d8 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x1ce91f8 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x1cec0d8 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x1ceefb8 CPU:01 THREAD   :THNANOSLEEP      pid:1 tid:2
+t:0x1cf0340 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x1cf0340 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1cf0b10 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1cf3608 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x1cf3608 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x1cf3dd8 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1cf5930 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x1cf6cb8 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x1d00510 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1d00510 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1d00ce0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1d02068 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x1d02068 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x1d02838 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x1d07e28 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x1d22408 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1d22408 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1d22bd8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1d2b0a8 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x1d2c048 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x1d34900 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x1d34900 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x1d350d0 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x1d350d0 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x1d3ae90 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x1d3c9e8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1d3c9e8 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1d3d1b8 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x1d3d1b8 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1d63ed0 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0x1d65258 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1d65258 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1d65a28 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1d661f8 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x1d661f8 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x1d669c8 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x1d6fa50 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x1d70220 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x1d715a8 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x1d74870 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x1d7a630 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x1d7e0c8 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x1d7e0c8 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1d7e898 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x1d8a418 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1d8a418 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1d8abe8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1d91948 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x1d928e8 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x1d9b588 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x1d9b588 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1d9bd58 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x1da6168 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1da6168 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1da6938 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1db0d48 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x1db3c28 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x1dbbd10 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x1dc68f0 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1dc68f0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1dc70c0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1dc8830 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x1dc8830 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x1dc9000 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x1dd8230 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x1ddbcc8 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x1de9b70 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x1df1870 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x1df1870 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x1df2040 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1dfa510 CPU:01 THREAD   :THNANOSLEEP      pid:100 tid:2
+t:0x1dfb898 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1dfb898 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1dfc068 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1e002d0 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x1e031b0 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x1e09b28 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1e09b28 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x1e0a2f8 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x1e0b298 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x1e0d5c0 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x1e0f8e8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x1e0f8e8 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x1e100b8 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1e13f38 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x1e1a0e0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x1e1a0e0 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1e1a8b0 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1e1e730 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x1e1e730 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x1e1ef00 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x1e3cf78 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x1e3e6e8 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x1e3ead0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x1e3ead0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x1e3f2a0 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x1e44c78 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x1e46bb8 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x1e48af8 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0x1e49e80 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x1e49e80 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1e4a650 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x1e4e0e8 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1e4e0e8 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1e4e8b8 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1e7bf48 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1e7bf48 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1e7c718 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1e7d2d0 CPU:00 THREAD   :THNANOSLEEP      pid:100 tid:1
+t:0x1e7e658 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x1e7e658 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x1e7ee28 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x1e8dc70 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0x1e8eff8 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1e8eff8 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x1e8f7c8 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x1e9e9f8 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x1e9e9f8 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1e9f1c8 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x1ea18d8 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x1ea18d8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1ea20a8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1ea3fe8 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x1ea5b40 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x1eaa190 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x1eacc88 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x1eb3218 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x1eb41b8 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x1ebb300 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x1ebb300 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1ebbad0 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x1ec14a8 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x1ed6c68 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1ed6c68 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1ed7438 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1ee2bd0 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x1ee2bd0 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1ee33a0 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x1ee5ab0 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x1ee81c0 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x1ef1a18 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x1f00c48 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x1f00c48 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x1f01418 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x1f03740 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1f03740 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x1f03f10 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x1f27578 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x1f27578 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1f27d48 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x1f338c8 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x1f34480 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x1f392a0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x1f392a0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1f39a70 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1f40bb8 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x1f40bb8 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x1f41388 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1f63668 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x1f66160 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x1f6c6f0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x1f6c6f0 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1f6cad8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1f6cad8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1f6cec0 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x1f6d2a8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1f795f8 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x1f7c8c0 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x1f87888 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x1f93020 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x1f93020 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x1f937f0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x1f9e7b8 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x1f9e7b8 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x1f9ef88 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1fa31f0 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x1fa5900 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x1faed70 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x1faed70 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x1faf540 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x1fbc830 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x1fbc830 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x1fbd000 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x1fd56a0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x1fd56a0 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x1fd5e70 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x1fd9cf0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x1fd9cf0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x1fda4c0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x1fe8b38 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x1feb248 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x1ff7d68 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:1
+t:0x1ff90f0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x1ff90f0 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x1ff98c0 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x1ffa478 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x20067c8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x20067c8 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x2006f98 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x20234b8 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x20234b8 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x2023c88 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x2031b30 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x2031b30 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x2032300 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x203c328 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x203c328 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x203caf8 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x20597e8 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x205c2e0 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x205d668 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x205d668 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x205de38 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x205e9f0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x205e9f0 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x205f1c0 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x20614e8 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x2063428 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x2068e00 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x20691e8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x20691e8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x20699b8 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x2078fd0 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x207a358 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x207f178 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x207f178 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x207f948 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x2082058 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x2098f88 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x2098f88 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x2099758 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x20ad3c0 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x20ad3c0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x20adb90 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:2
+t:0x20adb90 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x20aef18 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x20aef18 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x20af6e8 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x20b3950 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x20b48f0 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x20bf4d0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x20bf4d0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x20bfca0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x20c8170 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x20cb050 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x20cc3d8 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x20cc3d8 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x20ccba8 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x20d7b70 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x20d8728 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x20d8728 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x20d8ef8 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x20d9e98 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x20e7d40 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x20e7d40 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x20e8510 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x20f05f8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x20f05f8 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x20f0dc8 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x20f7358 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x20f7358 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x20f7b28 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x20f9680 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:1
+t:0x20faa08 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x20faa08 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x20fb1d8 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x20fec70 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x2100bb0 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x2109850 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x210afc0 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x210c730 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x210e288 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x210e288 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x210ea58 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x211e070 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x211e070 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x211e840 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x2121b08 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:2
+t:0x2122e90 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x2122e90 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x2123660 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x21343e8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x21343e8 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x2134bb8 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x213c8b8 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x213e7f8 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x2148438 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x2148438 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x2148c08 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x214edb0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x214edb0 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x214f580 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x2150cf0 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x2152c30 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x21566c8 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x21595a8 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x216d9e0 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x216d9e0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x216e1b0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x217a8e8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x217a8e8 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x217b0b8 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x217dbb0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x217dbb0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x217e380 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x2191430 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x2191430 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x2191c00 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x21a8748 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x21a8748 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x21a8f18 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x21be6d8 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x21be6d8 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x21beea8 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x21cbdb0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x21cbdb0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x21cc580 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x21d4a50 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x21d7160 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x21e82d0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x21e82d0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x21e8aa0 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x21e9270 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x21e9270 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x21e9a40 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x2201cf8 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0x2203080 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x2203080 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x2203850 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x220a1c8 CPU:01 THREAD   :THNANOSLEEP      pid:1 tid:2
+t:0x220b550 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x220b550 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x220bd20 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x2223038 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x2224b90 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x2233dc0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x2233dc0 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x2234590 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x2238fc8 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0x223a350 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x223a350 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x223ab20 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x223ed88 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x223fd28 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x2243f90 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x2247258 CPU:01 THREAD   :THNANOSLEEP      pid:100 tid:2
+t:0x22485e0 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x22485e0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x2248db0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x2259f20 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x2259f20 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x225a6f0 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x225aec0 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x225ba78 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x22679e0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x22679e0 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x22681b0 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x226c800 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x226c800 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x226cfd0 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x22869f8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x22869f8 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x22871c8 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x2298ef0 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0x229a278 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x229a278 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x229aa48 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x229d928 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0x229ecb0 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x229ecb0 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x229f480 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x22a3300 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x22a3eb8 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x22abfa0 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x22abfa0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x22ac770 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x22b5028 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x22b5028 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x22b57f8 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x22b7350 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x22b9e48 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x22b9e48 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x22bd4f8 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x22bdcc8 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x22be880 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x22bec68 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x22bec68 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x22bf438 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x22c6d50 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x22d6368 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x22d6368 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x22d6b38 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x22d6b38 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x22d6b38 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x22d7308 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x22e8c48 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x22e8c48 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x22e9418 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x2303de0 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x2303de0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x23045b0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x23064f0 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x2306cc0 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x2308430 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x2308430 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x2308c00 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x230a370 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x230b310 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x2312840 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x2312840 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x2314780 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x2317660 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x2317660 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x2317e30 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x2318218 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x2318218 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x23189e8 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x23260c0 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x23287d0 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x2343968 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x2343968 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x2344138 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x234cdd8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x234cdd8 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x234d5a8 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x235fe88 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0x2361210 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x2361210 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x23619e0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x2375648 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x2375648 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x2375e18 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x238b1f0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x238b1f0 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x238b9c0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x2394a48 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:2
+t:0x2395dd0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x2395dd0 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x23965a0 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x23b74f8 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x23b74f8 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x23b7cc8 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x23bf1f8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x23bf1f8 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x23bf9c8 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x23d2690 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x23d2690 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x23d2e60 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x23e10f0 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x23e1ca8 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x23e3030 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x23e3030 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x23e3800 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x23eb118 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x23eb118 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x23eb8e8 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x23f7080 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x23f7850 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x23faf00 CPU:00 THREAD   :THNANOSLEEP      pid:100 tid:1
+t:0x23fc288 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x23fc288 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x23fca58 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x2404370 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x2404370 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x2404b40 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x24158c8 CPU:01 THREAD   :THNANOSLEEP      pid:1 tid:2
+t:0x2416c50 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x2416c50 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x2417420 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x241ba70 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x241e568 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x241f508 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:1
+t:0x2420890 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x2420890 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x2421060 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x2424af8 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x2425a98 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x2425a98 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x2426268 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x242db80 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x242db80 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x242e350 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x243f8a8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x243f8a8 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x2440078 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x244e308 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:1
+t:0x244f690 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x244f690 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x244fe60 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x24519b8 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x24519b8 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x2452188 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x2467178 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x2467178 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x2467948 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x247cd20 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x247cd20 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x247d4f0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x248ee30 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0x24901b8 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x24901b8 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x2490988 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x24ab738 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x24ab738 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x24abf08 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x24b14f8 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x24b14f8 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x24b1cc8 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x24ca750 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x24ca750 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x24caf20 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x24d1898 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x24d3bc0 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x24d4390 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x1
+t:0x24d4f48 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x1
+t:0x24d6e88 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x24d9980 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x24dc090 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x24dc090 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x24dc860 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x24dd418 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x24def70 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x24e35c0 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x24e60b8 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:2
+t:0x24e7440 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x24e7440 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x24e7c10 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x24ef140 CPU:01 THREAD   :THNANOSLEEP      pid:100 tid:2
+t:0x24f04c8 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x24f04c8 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x24f0c98 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x24ff310 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x24ff310 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x24ffae0 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x2511fd8 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x2511fd8 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x25127a8 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x2523530 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0x25248b8 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x25248b8 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x2525088 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x2530050 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x25313d8 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x2532378 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x2532b48 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x253c3a0 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x253c3a0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x253cb70 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x2542160 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x2546f80 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x2546f80 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x2547750 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x255fdf0 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0x2561178 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x2561178 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x2561948 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x25630b8 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x25630b8 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x2563888 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x257ea20 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x257ea20 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x257f1f0 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x2592a70 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x2592a70 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x2593240 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x2594d98 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x2594d98 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x2595568 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x25b8018 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:1
+t:0x25b93a0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x25b93a0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x25b9b70 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x25bce38 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x25bce38 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x25bd608 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x25ca128 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x25ca128 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x25ca8f8 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x25d06b8 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x25d06b8 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x25d0e88 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x25d7418 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x25d7418 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x25d7be8 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x25e3768 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x25e6260 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x25e9140 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:1
+t:0x25ea4c8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x25ea4c8 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x25eac98 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x25eac98 CPU:01 THREAD   :THNANOSLEEP      pid:1 tid:2
+t:0x25ec020 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x25ec020 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x25ec7f0 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x25f6fe8 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x25f9ec8 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x25fc1f0 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x25fc1f0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x25fc9c0 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x2605e30 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0x26071b8 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x26071b8 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x2607988 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x26090f8 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xe
+t:0x260a098 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xe
+t:0x2613508 CPU:01 THREAD   :THNANOSLEEP      pid:1 tid:2
+t:0x2614890 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x2614890 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x2615060 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x2618710 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x2618710 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x2618ee0 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x2624290 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x2624290 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x2624678 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x2624a60 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x2625a00 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x2632138 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0x26334c0 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x26334c0 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x2633c90 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x2633c90 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x2644a18 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x2644a18 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x26451e8 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x2654be8 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x2654be8 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x26553b8 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x2665970 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x2665970 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x2666140 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x2668850 CPU:00 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x2669bd8 CPU:00 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x266e228 CPU:00 THREAD   :THNANOSLEEP      pid:300 tid:2
+t:0x266f5b0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x266f5b0 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x266fd80 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x2678e08 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x267b518 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x2682e30 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x2682e30 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x2683600 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x268a748 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x268a748 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x268af18 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x2697650 CPU:01 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x2698dc0 CPU:01 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x26a2a00 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x26a2a00 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x26a31d0 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x26aa700 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x26aa700 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x26aaed0 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x26cc9e0 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x26cc9e0 CPU:01 THREAD   :THREADY          pid:200 tid:1
+t:0x26cd1b0 CPU:01 THREAD   :THRUNNING        pid:200 tid:1
+t:0x26cfca8 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x26cfca8 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x26d0478 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x26d1418 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x26d3b28 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x26dcf98 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x26dcf98 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x26dd768 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x26dfe78 CPU:00 INT_ENTR :INT_ENTR         inkernel:0x4
+t:0x26e2588 CPU:00 INT_EXIT :INT_EXIT         inkernel:0x4
+t:0x26e2d58 CPU:01 THREAD   :THNANOSLEEP      pid:200 tid:1
+t:0x26e40e0 CPU:01 THREAD   :THSTOPPED        pid:200 tid:1
+t:0x26e40e0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x26e48b0 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x26ea670 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x26ea670 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x26eaa58 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x26eae40 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x26eb9f8 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x26f8130 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x26f8130 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x26f8900 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x26f9c88 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x2704c50 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x2704c50 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x2705420 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x2707f18 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0x27092a0 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x27092a0 CPU:00 THREAD   :THREADY          pid:300 tid:1
+t:0x2709a70 CPU:00 THREAD   :THRUNNING        pid:300 tid:1
+t:0x2714a38 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x2714a38 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x2715208 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x2719088 CPU:01 INT_ENTR :INT_ENTR         inkernel:0xb
+t:0x2719c40 CPU:01 INT_EXIT :INT_EXIT         inkernel:0xb
+t:0x271dac0 CPU:00 THREAD   :THSTOPPED        pid:300 tid:1
+t:0x271dac0 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x271e290 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x2730b70 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x2730b70 CPU:01 THREAD   :THREADY          pid:1 tid:2
+t:0x2731340 CPU:01 THREAD   :THRUNNING        pid:1 tid:2
+t:0x27326c8 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x27326c8 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x2732e98 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x27476b8 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x27476b8 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x2747e88 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x274f7a0 CPU:01 THREAD   :THSTOPPED        pid:1 tid:2
+t:0x274f7a0 CPU:01 THREAD   :THREADY          pid:100 tid:2
+t:0x274ff70 CPU:01 THREAD   :THRUNNING        pid:100 tid:2
+t:0x2755d30 CPU:01 THREAD   :THSEND           pid:100 tid:2
+t:0x2757c70 CPU:01 THREAD   :THRECEIVE        pid:200 tid:1
+t:0x27610e0 CPU:01 THREAD   :THREPLY          pid:200 tid:1
+t:0x2763020 CPU:01 THREAD   :THSTOPPED        pid:100 tid:2
+t:0x2765b18 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x2765b18 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x27662e8 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x2783f78 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0x2785300 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1
+t:0x2785300 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x2785ad0 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x27adb70 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x27adb70 CPU:00 THREAD   :THREADY          pid:100 tid:1
+t:0x27ae340 CPU:00 THREAD   :THRUNNING        pid:100 tid:1
+t:0x27c17d8 CPU:00 THREAD   :THSTOPPED        pid:100 tid:1
+t:0x27c17d8 CPU:00 THREAD   :THREADY          pid:300 tid:2
+t:0x27c1fa8 CPU:00 THREAD   :THRUNNING        pid:300 tid:2
+t:0x27d5440 CPU:00 THREAD   :THSTOPPED        pid:300 tid:2
+t:0x27d5440 CPU:00 THREAD   :THREADY          pid:1 tid:1
+t:0x27d5c10 CPU:00 THREAD   :THRUNNING        pid:1 tid:1
+t:0x27f8aa8 CPU:00 THREAD   :THNANOSLEEP      pid:1 tid:1
+t:0x27f9e30 CPU:00 THREAD   :THSTOPPED        pid:1 tid:1

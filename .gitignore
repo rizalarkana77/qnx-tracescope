@@ -1,0 +1,4 @@
+node_modules/
+.gnokey-home/
+*.log
+__pycache__/
